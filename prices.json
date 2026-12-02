@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-01T23:05:16Z",
-  "fetched_at_unix": 1796166316,
+  "fetched_at_utc": "2026-12-02T11:51:26Z",
+  "fetched_at_unix": 1796212286,
   "source": "finnhub.io/api/v1/quote + query1.finance.yahoo.com/v8/finance/chart",
   "symbols_requested": 64,
   "symbols_ok": 64,
@@ -657,10 +657,10 @@
       "desc": "S&P 500 指数"
     },
     "NASDAQ": {
-      "price": 24800.0469,
+      "price": 24800.0508,
       "prev_close": 24479.2109,
-      "change": 320.8359,
-      "change_pct": 1.3106,
+      "change": 320.8398,
+      "change_pct": 1.3107,
       "symbol": "^IXIC",
       "desc": "Nasdaq 综合指数"
     },
@@ -673,34 +673,34 @@
       "desc": "Dow 道琼斯工业指数"
     },
     "VIX": {
-      "price": 19.26,
-      "prev_close": 21.96,
-      "change": -2.7,
-      "change_pct": -12.2951,
+      "price": 19.61,
+      "prev_close": 19.26,
+      "change": 0.35,
+      "change_pct": 1.8172,
       "symbol": "^VIX",
       "desc": "恐慌指数——低说明市场淡定，高说明在害怕"
     },
     "SOX": {
-      "price": 9883.1855,
+      "price": 9883.1904,
       "prev_close": 9438.71,
-      "change": 444.4756,
+      "change": 444.4805,
       "change_pct": 4.7091,
       "symbol": "^SOX",
       "desc": "费城半导体指数"
     },
     "WTI": {
-      "price": 86.33,
-      "prev_close": 82.4,
-      "change": 3.93,
-      "change_pct": 4.7694,
+      "price": 87.48,
+      "prev_close": 86.41,
+      "change": 1.07,
+      "change_pct": 1.2383,
       "symbol": "CL=F",
       "desc": "WTI 原油期货，美元/桶"
     },
     "GOLD": {
-      "price": 3632.0,
-      "prev_close": 3665.8,
-      "change": -33.8,
-      "change_pct": -0.922,
+      "price": 3658.7,
+      "prev_close": 3627.7,
+      "change": 31.0,
+      "change_pct": 0.8545,
       "symbol": "GC=F",
       "desc": "黄金期货，美元/盎司"
     },
@@ -721,10 +721,10 @@
       "desc": "30 年期美国国债利息，%"
     },
     "DXY": {
-      "price": 104.727,
-      "prev_close": 104.39,
-      "change": 0.337,
-      "change_pct": 0.3228,
+      "price": 104.699,
+      "prev_close": 104.72,
+      "change": -0.021,
+      "change_pct": -0.0201,
       "symbol": "DX-Y.NYB",
       "desc": "美元指数"
     }
