@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-08T23:04:30Z",
-  "fetched_at_unix": 1796771070,
+  "fetched_at_utc": "2026-12-09T00:09:31Z",
+  "fetched_at_unix": 1796774971,
   "source": "finnhub.io/api/v1/quote + query1.finance.yahoo.com/v8/finance/chart",
   "symbols_requested": 68,
   "symbols_ok": 68,
@@ -729,18 +729,18 @@
       "desc": "费城半导体指数"
     },
     "WTI": {
-      "price": 82.28,
+      "price": 82.15,
       "prev_close": 81.59,
-      "change": 0.69,
-      "change_pct": 0.8457,
+      "change": 0.56,
+      "change_pct": 0.6864,
       "symbol": "CL=F",
       "desc": "WTI 原油期货，美元/桶"
     },
     "GOLD": {
-      "price": 3783.6001,
+      "price": 3775.2,
       "prev_close": 3784.8,
-      "change": -1.2,
-      "change_pct": -0.0317,
+      "change": -9.6001,
+      "change_pct": -0.2536,
       "symbol": "GC=F",
       "desc": "黄金期货，美元/盎司"
     },
@@ -761,10 +761,10 @@
       "desc": "30 年期美国国债利息，%"
     },
     "DXY": {
-      "price": 104.74,
+      "price": 104.753,
       "prev_close": 104.64,
-      "change": 0.1,
-      "change_pct": 0.0956,
+      "change": 0.113,
+      "change_pct": 0.108,
       "symbol": "DX-Y.NYB",
       "desc": "美元指数"
     }
