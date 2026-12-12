@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-11T23:04:30Z",
-  "fetched_at_unix": 1797030270,
+  "fetched_at_utc": "2026-12-12T06:36:06Z",
+  "fetched_at_unix": 1797057366,
   "source": "finnhub.io/api/v1/quote + query1.finance.yahoo.com/v8/finance/chart",
   "symbols_requested": 68,
   "symbols_ok": 68,
@@ -721,26 +721,26 @@
       "desc": "恐慌指数——低说明市场淡定，高说明在害怕"
     },
     "SOX": {
-      "price": 9167.8379,
+      "price": 9167.8398,
       "prev_close": 8794.9502,
-      "change": 372.8877,
+      "change": 372.8896,
       "change_pct": 4.2398,
       "symbol": "^SOX",
       "desc": "费城半导体指数"
     },
     "WTI": {
-      "price": 76.95,
+      "price": 77.2,
       "prev_close": 81.91,
-      "change": -4.96,
-      "change_pct": -6.0554,
+      "change": -4.71,
+      "change_pct": -5.7502,
       "symbol": "CL=F",
       "desc": "WTI 原油期货，美元/桶"
     },
     "GOLD": {
-      "price": 3753.3999,
+      "price": 3743.7,
       "prev_close": 3745.8,
-      "change": 7.5999,
-      "change_pct": 0.2029,
+      "change": -2.1001,
+      "change_pct": -0.0561,
       "symbol": "GC=F",
       "desc": "黄金期货，美元/盎司"
     },
@@ -748,7 +748,7 @@
       "price": 4.883,
       "prev_close": 4.929,
       "change": -0.046,
-      "change_pct": -0.9332,
+      "change_pct": -0.9333,
       "symbol": "^TNX",
       "desc": "10 年期美国国债利息，%"
     },
@@ -761,10 +761,10 @@
       "desc": "30 年期美国国债利息，%"
     },
     "DXY": {
-      "price": 105.493,
+      "price": 105.51,
       "prev_close": 105.67,
-      "change": -0.177,
-      "change_pct": -0.1675,
+      "change": -0.16,
+      "change_pct": -0.1514,
       "symbol": "DX-Y.NYB",
       "desc": "美元指数"
     }
