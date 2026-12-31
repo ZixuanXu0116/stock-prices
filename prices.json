@@ -1,6 +1,6 @@
 {
-  "fetched_at_utc": "2026-12-30T23:04:45Z",
-  "fetched_at_unix": 1798671885,
+  "fetched_at_utc": "2026-12-31T01:10:07Z",
+  "fetched_at_unix": 1798679407,
   "source": "finnhub.io/api/v1/quote + query1.finance.yahoo.com/v8/finance/chart",
   "symbols_requested": 68,
   "symbols_ok": 68,
@@ -745,10 +745,10 @@
       "desc": "30 年期美国国债利息，%"
     },
     "DXY": {
-      "price": 106.96,
+      "price": 106.97,
       "prev_close": 106.81,
-      "change": 0.15,
-      "change_pct": 0.1404,
+      "change": 0.16,
+      "change_pct": 0.1498,
       "symbol": "DX-Y.NYB",
       "desc": "美元指数"
     }
